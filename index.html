@@ -293,10 +293,10 @@
 
     <main class="wrap">
       <section class="stats" aria-label="Ecosystem summary">
-        <div class="stat"><strong>19</strong><span>Live Interactive Sandboxes (20 Pages Sites)</span></div>
+        <div class="stat"><strong>20</strong><span>Live Interactive Sandboxes (21 Pages Sites)</span></div>
         <div class="stat"><strong>47 / 45 / 57</strong><span>OHQS Forms / 5-Module / Overlays (35 States + DC)</span></div>
+        <div class="stat"><strong>301</strong><span>Live Embeds (225 Calculators + 76 Reference Widgets)</span></div>
         <div class="stat"><strong>36</strong><span>Pure-Math Calculators (10 Languages: TS, Py, Go, Swift, Rust, PHP, C#, Java, Ruby, Dart)</span></div>
-        <div class="stat"><strong>Big 4</strong><span>React, Vue, Svelte &amp; Web Components</span></div>
         <div class="stat"><strong>MIT &amp; CC BY 4.0</strong><span>Zero Telemetry · Zero Invented Prices</span></div>
       </section>
 
@@ -320,7 +320,7 @@
         <ul>
           <li><a href="https://instabids.ai/llms.txt" rel="noopener noreferrer">instabids.ai/llms.txt</a> — AI &amp; agent overview</li>
           <li><a href="https://instabids.ai/us/feed.xml" rel="noopener noreferrer">instabids.ai/us/feed.xml</a> — Live Atom feed (500 entries + WebSub hub)</li>
-          <li><a href="https://instabids.ai/us/calculators" rel="noopener noreferrer">instabids.ai/us/calculators</a> — 221 calculators across 11 category sub-hubs (<a href="https://instabids.ai/us/calculators/index.json" rel="noopener noreferrer">index.json</a>)</li>
+          <li><a href="https://instabids.ai/us/calculators" rel="noopener noreferrer">instabids.ai/us/calculators</a> — 225 live calculators across 11 category sub-hubs + 76 reference widgets = 301 live embeds (<a href="https://instabids.ai/us/calculators/index.json" rel="noopener noreferrer">index.json</a>)</li>
           <li><a href="https://instabids.ai/us/r/registry.json" rel="noopener noreferrer">instabids.ai/us/r/registry.json</a> — Live shadcn/ui Registry (11 CLI-installable calculator &amp; OHQS scope items)</li>
           <li><a href="https://instabids.ai/us/scope-checklists" rel="noopener noreferrer">instabids.ai/us/scope-checklists</a> — 47 OHQS scope packs (<a href="https://instabids.ai/us/scope-checklists/coverage" rel="noopener noreferrer">Coverage Matrix</a>)</li>
           <li><a href="https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder" rel="noopener noreferrer">Contractor Bid-Sheet Builder</a> — Live OHQS v1 reference app</li>
@@ -401,11 +401,20 @@
           demo: "https://instabids.github.io/ohqs-validator-studio/"
         },
         {
+          name: "ohqs-scope-diff-studio",
+          category: "Standards & Templates",
+          version: "v1.0.0",
+          license: "MIT & CC BY 4.0",
+          description: "Zero-dependency, zero-cookie client-side 3-Bid Line-Item Scope Diff & Permit Completeness Studio built on OHQS v1.7.0 (47 trade packs, 45 5-module packs, 57 .gov city overlays across 35 states + DC) with Bid A/B/C mismatch flags and Markdown/JSON/PDF export.",
+          repo: "https://github.com/instabids/ohqs-scope-diff-studio",
+          demo: "https://instabids.github.io/ohqs-scope-diff-studio/"
+        },
+        {
           name: "ohqs-embed-playground",
           category: "Standards & Templates",
-          version: "v1.1.0",
+          version: "v1.2.0",
           license: "MIT",
-          description: "Zero-dependency interactive embed and shadcn/ui CLI snippet generator for 221+ live calculators and 11 registry items across HTML (w.js), shadcn CLI, React, Vue 3, Svelte 5, and Web Components (credit=off default).",
+          description: "Zero-dependency interactive embed and shadcn/ui CLI snippet generator for all 301 live embeds (225 calculators + 76 reference widgets) and 11 registry items across HTML (w.js), shadcn CLI, React, Vue 3, Svelte 5, and Web Components (credit=off default).",
           repo: "https://github.com/instabids/ohqs-embed-playground",
           demo: "https://instabids.github.io/ohqs-embed-playground/"
         },
@@ -675,7 +684,7 @@
       const countEl = document.getElementById("count-label");
 
       function renderPills() {
-        pillsEl.innerHTML = "";
+        pillsEl.textContent = "";
         for (const cat of categories) {
           const btn = document.createElement("button");
           btn.type = "button";
@@ -703,7 +712,7 @@
           );
         });
         countEl.textContent = `Showing ${filtered.length} of ${ITEMS.length} repositories`;
-        gridEl.innerHTML = "";
+        gridEl.textContent = "";
         for (const item of filtered) {
           const card = document.createElement("article");
           card.className = "card";

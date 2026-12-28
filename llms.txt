@@ -14,7 +14,8 @@ GitHub organization: https://github.com/instabids
 - OHQS Offline-First Blind-Bid & RFP Comparison Studio (47 forms · 45/45 5-module packs · Bidder A/B/C): https://instabids.github.io/ohqs-blind-bid-studio/
 - OHQS Bilingual EN/ES Scope & Permit Readiness Wizard (47 forms · 57 .gov overlays · 35 states + DC): https://instabids.github.io/ohqs-bilingual-scope-wizard/
 - OHQS Schema Validator & Linter Studio (149 bundled v1.7.0 records · RFC 0001 probe · CI YAML): https://instabids.github.io/ohqs-validator-studio/
-- OHQS Embed & shadcn/ui Snippet Playground (221+ calculators · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
+- OHQS 3-Bid Line-Item Scope Diff & Permit Completeness Studio (47 trade packs · 45 5-module packs · 57 .gov overlays · Bid A/B/C): https://instabids.github.io/ohqs-scope-diff-studio/
+- OHQS Embed & shadcn/ui Snippet Playground (301 live embeds: 225 calculators + 76 reference widgets · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
 - Agent Skills (skills.sh) & Cursor Rules (v1.3.4): https://github.com/instabids/agent-skills
 - Universal AI Coding-Agent Rules & Prompt Pack (Cursor, Claude Code, Windsurf, Copilot, Cline, Codex, v0/Bolt/Lovable): https://instabids.github.io/ohqs-ai-coding-rules/
 
@@ -25,7 +26,7 @@ GitHub organization: https://github.com/instabids
 - HOA Three-Bid RFP & Scope Comparison Kit: https://instabids.ai/us/tools/hoa-three-bid-rfp-and-scope-comparison-kit
 - Disaster Recovery Bid & Permit Checklist: https://instabids.ai/us/disaster-recovery-contractor-bid-and-permit-checklist
 - 2027 U.S. Home Permit Complexity & Code-Cliff Index: https://instabids.ai/us/research/2027-us-home-permit-complexity-and-code-cliff-index
-- 221 Live Calculators (11 Category Sub-Hubs): https://instabids.ai/us/calculators · https://instabids.ai/us/calculators/index.json
+- 225 Live Calculators (11 Category Sub-Hubs) + 76 Reference Widgets = 301 Live Embeds: https://instabids.ai/us/calculators · https://instabids.ai/us/calculators/index.json
 - Live shadcn/ui Registry (11 installable items): https://instabids.ai/us/r/registry.json
 - Live Atom Feed (500 entries + WebSub): https://instabids.ai/us/feed.xml
 

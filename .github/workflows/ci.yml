@@ -37,9 +37,10 @@ jobs:
           ld = json.loads(m.group(1))
           assert len(ld["@graph"]) == 2
 
+          assert "innerHTML" not in html, "Found unexpected innerHTML in index.html"
           root = ET.fromstring(sitemap)
           locs = [el.text for el in root.iter() if el.tag.endswith("loc")]
-          assert len(locs) == 20 and len(set(locs)) == 20, f"Expected 20 unique sitemap URLs, found {len(locs)}"
+          assert len(locs) == 21 and len(set(locs)) == 21, f"Expected 21 unique sitemap URLs, found {len(locs)}"
           assert "Sitemap: https://instabids.github.io/sitemap.xml" in robots
           print(f"PASS: instabids.github.io validated ({len(locs)} sitemap URLs, valid JSON-LD)")
           PY
