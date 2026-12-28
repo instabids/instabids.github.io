@@ -293,9 +293,9 @@
 
     <main class="wrap">
       <section class="stats" aria-label="Ecosystem summary">
-        <div class="stat"><strong>15</strong><span>Live Interactive Sandboxes (16 Pages Sites)</span></div>
+        <div class="stat"><strong>16</strong><span>Live Interactive Sandboxes (17 Pages Sites)</span></div>
         <div class="stat"><strong>47 / 40 / 47</strong><span>OHQS Forms / 5-Module / Overlays (26 States)</span></div>
-        <div class="stat"><strong>36</strong><span>Pure-Math Calculators (6 Languages: TS, Py, Go, Swift, Rust, PHP)</span></div>
+        <div class="stat"><strong>36</strong><span>Pure-Math Calculators (7 Languages: TS, Py, Go, Swift, Rust, PHP, C#)</span></div>
         <div class="stat"><strong>Big 4</strong><span>React, Vue, Svelte &amp; Web Components</span></div>
         <div class="stat"><strong>MIT &amp; CC BY 4.0</strong><span>Zero Telemetry · Zero Invented Prices</span></div>
       </section>
@@ -320,7 +320,7 @@
         <ul>
           <li><a href="https://instabids.ai/llms.txt" rel="noopener noreferrer">instabids.ai/llms.txt</a> — AI &amp; agent overview</li>
           <li><a href="https://instabids.ai/us/feed.xml" rel="noopener noreferrer">instabids.ai/us/feed.xml</a> — Live Atom feed (500 entries + WebSub hub)</li>
-          <li><a href="https://instabids.ai/us/calculators" rel="noopener noreferrer">instabids.ai/us/calculators</a> — 217 calculators across 11 category sub-hubs (<a href="https://instabids.ai/us/calculators/index.json" rel="noopener noreferrer">index.json</a>)</li>
+          <li><a href="https://instabids.ai/us/calculators" rel="noopener noreferrer">instabids.ai/us/calculators</a> — 221 calculators across 11 category sub-hubs (<a href="https://instabids.ai/us/calculators/index.json" rel="noopener noreferrer">index.json</a>)</li>
           <li><a href="https://instabids.ai/us/r/registry.json" rel="noopener noreferrer">instabids.ai/us/r/registry.json</a> — Live shadcn/ui Registry (11 CLI-installable calculator &amp; OHQS scope items)</li>
           <li><a href="https://instabids.ai/us/scope-checklists" rel="noopener noreferrer">instabids.ai/us/scope-checklists</a> — 47 OHQS scope packs (<a href="https://instabids.ai/us/scope-checklists/coverage" rel="noopener noreferrer">Coverage Matrix</a>)</li>
           <li><a href="https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder" rel="noopener noreferrer">Contractor Bid-Sheet Builder</a> — Live OHQS v1 reference app</li>
@@ -376,11 +376,20 @@
         {
           name: "ohqs-embed-playground",
           category: "Standards & Templates",
-          version: "v1.0.0",
+          version: "v1.1.0",
           license: "MIT",
-          description: "Zero-dependency interactive embed and shadcn/ui CLI snippet generator for 217+ live calculators and 11 registry items across HTML (w.js), shadcn CLI, React, Vue 3, Svelte 5, and Web Components (credit=off default).",
+          description: "Zero-dependency interactive embed and shadcn/ui CLI snippet generator for 221+ live calculators and 11 registry items across HTML (w.js), shadcn CLI, React, Vue 3, Svelte 5, and Web Components (credit=off default).",
           repo: "https://github.com/instabids/ohqs-embed-playground",
           demo: "https://instabids.github.io/ohqs-embed-playground/"
+        },
+        {
+          name: "us-home-permit-rules-atlas",
+          category: "Open Data & AI Agents",
+          version: "v1.0.0",
+          license: "MIT & CC BY 4.0",
+          description: "Zero-dependency civic explorer and CSV/JSON/Markdown exporter for 47 published flagship municipal .gov residential permit overlays across 26 U.S. states and 33 cities (OHQS v1.5.0).",
+          repo: "https://github.com/instabids/us-home-permit-rules-atlas",
+          demo: "https://instabids.github.io/us-home-permit-rules-atlas/"
         },
         {
           name: "open-home-datasets",
@@ -394,7 +403,7 @@
         {
           name: "agent-skills",
           category: "Open Data & AI Agents",
-          version: "v1.3.1",
+          version: "v1.3.2",
           license: "MIT",
           description: "Pure-utility, zero-telemetry Agent Skills (skills.sh), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data.",
           repo: "https://github.com/instabids/agent-skills",
@@ -403,7 +412,7 @@
         {
           name: "ohqs-ai-coding-rules",
           category: "Open Data & AI Agents",
-          version: "v1.0.0",
+          version: "v1.0.1",
           license: "MIT",
           description: "Universal drop-in AI coding-agent rules & prompt pack for Cursor, Claude Code, Windsurf, GitHub Copilot, Cline, Codex (AGENTS.md), and v0/Bolt/Lovable (credit=off default).",
           repo: "https://github.com/instabids/ohqs-ai-coding-rules",
@@ -501,6 +510,15 @@
           demo: ""
         },
         {
+          name: "home-project-calculators-dotnet",
+          category: "Pure-Math Calculators",
+          version: "v1.0.0 (.NET 8 / C#)",
+          license: "MIT",
+          description: "Zero-dependency C# / .NET 8 library (InstaBids.HomeCalculators) of 36 pure-math residential sizing calculators and OHQS v1.5.0 offline records & validators for ASP.NET Core, Blazor & Azure.",
+          repo: "https://github.com/instabids/home-project-calculators-dotnet",
+          demo: ""
+        },
+        {
           name: "home-calculators",
           category: "Pure-Math Calculators",
           version: "npm @1.1.0",
@@ -592,7 +610,8 @@
         }
       ];
 
-      const categories = ["All", "Live Sandboxes (13)", ...Array.from(new Set(ITEMS.map((i) => i.category)))];
+      const LIVE_SANDBOX_PILL = `Live Sandboxes (${ITEMS.filter((i) => i.demo).length})`;
+      const categories = ["All", LIVE_SANDBOX_PILL, ...Array.from(new Set(ITEMS.map((i) => i.category)))];
       let activeCategory = "All";
       let query = "";
 
@@ -620,8 +639,8 @@
       function renderGrid() {
         const q = query.trim().toLowerCase();
         const filtered = ITEMS.filter((item) => {
-          if (activeCategory === "Live Sandboxes (13)" && !item.demo) return false;
-          if (activeCategory !== "All" && activeCategory !== "Live Sandboxes (13)" && item.category !== activeCategory) return false;
+          if (activeCategory === LIVE_SANDBOX_PILL && !item.demo) return false;
+          if (activeCategory !== "All" && activeCategory !== LIVE_SANDBOX_PILL && item.category !== activeCategory) return false;
           if (!q) return true;
           return (
             item.name.toLowerCase().includes(q) ||

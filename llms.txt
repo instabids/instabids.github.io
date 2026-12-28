@@ -8,10 +8,11 @@ GitHub organization: https://github.com/instabids
 ## Open Standards & Datasets
 - Open Home Quote Standard (OHQS v1.5.0 — 47 packs, 40 5-module packs, 47 flagship city overlays across 26 states): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
 - Open Home Datasets (v1.5.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
+- U.S. Municipal Home Permit Rules Atlas (47 overlays · 26 states · CSV/JSON/MD export): https://instabids.github.io/us-home-permit-rules-atlas/
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
-- OHQS Embed & shadcn/ui Snippet Playground (217+ calculators · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
-- Agent Skills (skills.sh) & Cursor Rules (v1.3.1): https://github.com/instabids/agent-skills
+- OHQS Embed & shadcn/ui Snippet Playground (221+ calculators · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
+- Agent Skills (skills.sh) & Cursor Rules (v1.3.2): https://github.com/instabids/agent-skills
 - Universal AI Coding-Agent Rules & Prompt Pack (Cursor, Claude Code, Windsurf, Copilot, Cline, Codex, v0/Bolt/Lovable): https://instabids.github.io/ohqs-ai-coding-rules/
 
 ## Canonical Public Tools & Open-Data Endpoints on instabids.ai
@@ -21,7 +22,7 @@ GitHub organization: https://github.com/instabids
 - HOA Three-Bid RFP & Scope Comparison Kit: https://instabids.ai/us/tools/hoa-three-bid-rfp-and-scope-comparison-kit
 - Disaster Recovery Bid & Permit Checklist: https://instabids.ai/us/disaster-recovery-contractor-bid-and-permit-checklist
 - 2027 U.S. Home Permit Complexity & Code-Cliff Index: https://instabids.ai/us/research/2027-us-home-permit-complexity-and-code-cliff-index
-- 217 Live Calculators (11 Category Sub-Hubs): https://instabids.ai/us/calculators · https://instabids.ai/us/calculators/index.json
+- 221 Live Calculators (11 Category Sub-Hubs): https://instabids.ai/us/calculators · https://instabids.ai/us/calculators/index.json
 - Live shadcn/ui Registry (11 installable items): https://instabids.ai/us/r/registry.json
 - Live Atom Feed (500 entries + WebSub): https://instabids.ai/us/feed.xml
 
@@ -36,6 +37,7 @@ GitHub organization: https://github.com/instabids
 - Pure-Math Swift 5.9+ Package & OHQS v1.4.0 Validator (36 calculators, SwiftPM): https://github.com/instabids/home-project-calculators-swift
 - Pure-Math Rust Crate & OHQS v1.5.0 Validator (36 calculators, zero dependencies): https://github.com/instabids/home-project-calculators-rs
 - Pure-Math PHP 8.2+ Library & OHQS v1.5.0 Validator (36 calculators, WordPress/Laravel): https://github.com/instabids/home-project-calculators-php
+- Pure-Math C# / .NET 8 Library & OHQS v1.5.0 Validator (36 calculators, ASP.NET/Blazor/Azure): https://github.com/instabids/home-project-calculators-dotnet
 - Embed SDK (@instabids/home-calculators@1.1.0): https://github.com/instabids/home-calculators
 
 ## Product Boundaries
