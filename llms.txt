@@ -24,6 +24,7 @@ GitHub organization: https://github.com/instabids
 - OHQS Post-Storm & Insurance-Claim Damage Scope & Documentation Studio (59 trade packs · 75 municipal overlays · §3.5 ground-level safe photos · Print/PDF, MD, CSV, JSON): https://instabids.github.io/ohqs-storm-and-insurance-claim-scope-studio/
 - OHQS Pre-Listing Home Sale Repair & Inspection-Prep Scope Studio (59 trade packs · 75 municipal overlays · §3.5 safe documentation · anonymous 3-bid RFPs · Print/PDF, MD, CSV, JSON): https://instabids.github.io/ohqs-pre-listing-home-sale-repair-scope-studio/
 - OHQS New Homeowner 90-Day Priority Maintenance & Bid-Scope Planner Studio (Days 1-30/31-60/61-90 · 59 trade packs · 75 municipal overlays · §3.5 safe · anonymous 3-bid RFPs · Print/PDF, MD, CSV, JSON): https://instabids.github.io/ohqs-new-homeowner-90-day-scope-planner/
+- OHQS Pool, Leak & Outdoor Living Adaptive Scope Studio (OHQS v1.13.0 · 75 adaptive packs incl. Wave 20 Pool & Leak family · 73 5-module · 77 overlays / 63 cities · light-job streamlining · 1-tap Send to Any Contractor PDF/MD/CSV/JSON): https://instabids.github.io/ohqs-pool-and-outdoor-living-scope-studio/
 - OHQS Embed & shadcn/ui Snippet Playground (305 live embeds: 229 calculators + 76 reference widgets · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
 - Agent Skills (skills.sh) & Cursor Rules (v1.3.12): https://github.com/instabids/agent-skills
 - OHQS OpenAPI 3.1.0 & AI Agent Action Catalog (10 read-only public GET endpoints · OpenAI Agents, Claude MCP, LangChain, CrewAI, ai-plugin): https://instabids.github.io/ohqs-openapi-catalog/
@@ -63,6 +64,7 @@ GitHub organization: https://github.com/instabids
 - Pure-Math Zig Library & OHQS v1.11.1 Validators (36 calculators, zero dependencies, Zig 0.13+): https://github.com/instabids/home-calculators-zig
 - Pure-Math Scala 3 Library & OHQS v1.11.2 Validators (36 calculators, zero dependencies, Scala 3.6+): https://github.com/instabids/home-calculators-scala
 - Pure-Math Lua 5.4 / LuaJIT Library & OHQS v1.11.2 Validators (36 calculators, zero dependencies, LuaRocks): https://github.com/instabids/home-calculators-lua
+- Pure-Math C11 Single-Header Library & OHQS v1.13.0 Validators (36 calculators, zero dependencies, STB-style C11): https://github.com/instabids/home-calculators-c
 - Embed SDK (@instabids/home-calculators@1.1.0): https://github.com/instabids/home-calculators
 
 ## Product Boundaries
