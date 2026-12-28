@@ -12,6 +12,7 @@ GitHub organization: https://github.com/instabids
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
 - OHQS Embed & shadcn/ui Snippet Playground (217+ calculators · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
 - Agent Skills (skills.sh) & Cursor Rules (v1.3.1): https://github.com/instabids/agent-skills
+- Universal AI Coding-Agent Rules & Prompt Pack (Cursor, Claude Code, Windsurf, Copilot, Cline, Codex, v0/Bolt/Lovable): https://instabids.github.io/ohqs-ai-coding-rules/
 
 ## Canonical Public Tools & Open-Data Endpoints on instabids.ai
 - Scope Checklists Hub & Coverage Matrix: https://instabids.ai/us/scope-checklists · https://instabids.ai/us/scope-checklists/coverage
@@ -34,6 +35,7 @@ GitHub organization: https://github.com/instabids
 - Pure-Math Go 1.22+ Library & OHQS v1.4.0 Validator (36 calculators, pkg.go.dev): https://pkg.go.dev/github.com/instabids/home-project-calculators-go (Repo: https://github.com/instabids/home-project-calculators-go)
 - Pure-Math Swift 5.9+ Package & OHQS v1.4.0 Validator (36 calculators, SwiftPM): https://github.com/instabids/home-project-calculators-swift
 - Pure-Math Rust Crate & OHQS v1.5.0 Validator (36 calculators, zero dependencies): https://github.com/instabids/home-project-calculators-rs
+- Pure-Math PHP 8.2+ Library & OHQS v1.5.0 Validator (36 calculators, WordPress/Laravel): https://github.com/instabids/home-project-calculators-php
 - Embed SDK (@instabids/home-calculators@1.1.0): https://github.com/instabids/home-calculators
 
 ## Product Boundaries
