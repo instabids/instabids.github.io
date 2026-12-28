@@ -10,7 +10,7 @@ GitHub organization: https://github.com/instabids
 - Open Home Datasets (v1.4.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
-- Agent Skills (skills.sh) & Cursor Rules (v1.2.1): https://github.com/instabids/agent-skills
+- Agent Skills (skills.sh) & Cursor Rules (v1.3.0): https://github.com/instabids/agent-skills
 
 ## Canonical Public Tools & Open-Data Endpoints on instabids.ai
 - Scope Checklists Hub & Coverage Matrix: https://instabids.ai/us/scope-checklists · https://instabids.ai/us/scope-checklists/coverage
@@ -19,7 +19,8 @@ GitHub organization: https://github.com/instabids
 - HOA Three-Bid RFP & Scope Comparison Kit: https://instabids.ai/us/tools/hoa-three-bid-rfp-and-scope-comparison-kit
 - Disaster Recovery Bid & Permit Checklist: https://instabids.ai/us/disaster-recovery-contractor-bid-and-permit-checklist
 - 2027 U.S. Home Permit Complexity & Code-Cliff Index: https://instabids.ai/us/research/2027-us-home-permit-complexity-and-code-cliff-index
-- 213 Live Calculators (11 Category Sub-Hubs): https://instabids.ai/us/calculators · https://instabids.ai/us/calculators/index.json
+- 217 Live Calculators (11 Category Sub-Hubs): https://instabids.ai/us/calculators · https://instabids.ai/us/calculators/index.json
+- Live shadcn/ui Registry (11 installable items): https://instabids.ai/us/r/registry.json
 - Live Atom Feed (500 entries + WebSub): https://instabids.ai/us/feed.xml
 
 ## Big 4 Headless Framework Bindings & Pure-Math Calculators
