@@ -19,6 +19,7 @@ GitHub organization: https://github.com/instabids
 - OHQS Home Electrification, HVAC & Water Heater Upgrade Planner (BTU/tonnage, FHR, 240V amps · OHQS v1.8.0 · 50 packs · 57 .gov overlays): https://instabids.github.io/ohqs-home-energy-upgrade-planner/
 - OHQS Embed & shadcn/ui Snippet Playground (301 live embeds: 225 calculators + 76 reference widgets · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
 - Agent Skills (skills.sh) & Cursor Rules (v1.3.5): https://github.com/instabids/agent-skills
+- OHQS OpenAPI 3.1.0 & AI Agent Action Catalog (10 read-only public GET endpoints · OpenAI Agents, Claude MCP, LangChain, CrewAI, ai-plugin): https://instabids.github.io/ohqs-openapi-catalog/
 - Universal AI Coding-Agent Rules & Prompt Pack (Cursor, Claude Code, Windsurf, Copilot, Cline, Codex, v0/Bolt/Lovable): https://instabids.github.io/ohqs-ai-coding-rules/
 
 ## Canonical Public Tools & Open-Data Endpoints on instabids.ai
@@ -48,6 +49,7 @@ GitHub organization: https://github.com/instabids
 - Pure-Math Ruby 3.2+ Gem & OHQS v1.6.0 Validator (36 calculators, Rails/Sinatra/Shopify): https://github.com/instabids/home-project-calculators-rb
 - Pure-Math Dart 3 / Flutter Library & OHQS v1.6.0 Validator (36 calculators, iOS/Android/Web): https://github.com/instabids/home_project_calculators_dart
 - Pure-Math Kotlin 2.1 Library & OHQS v1.7.0 Validator (36 calculators, Android/Ktor/JVM): https://github.com/instabids/home-project-calculators-kt
+- Pure-Math C++20 Single-Header Library & OHQS v1.8.0 Validators (36 calculators, zero third-party deps): https://github.com/instabids/home-project-calculators-cpp
 - Embed SDK (@instabids/home-calculators@1.1.0): https://github.com/instabids/home-calculators
 
 ## Product Boundaries
