@@ -5,7 +5,7 @@ Canonical GitHub Pages landing hub ([instabids.github.io](https://instabids.gith
 ## Included Static Assets
 
 - [`index.html`](index.html) — Zero-dependency filterable hub with Schema.org JSON-LD metadata
-- [`sitemap.xml`](sitemap.xml) — Index of `https://instabids.github.io/` and all 32 live `instabids.github.io/*` sandboxes (33 live GitHub Pages sites total)
+- [`sitemap.xml`](sitemap.xml) — Index of `https://instabids.github.io/` and all 33 live `instabids.github.io/*` sandboxes (34 live GitHub Pages sites total)
 - [`robots.txt`](robots.txt) — Crawler directives referencing `sitemap.xml`
 - [`llms.txt`](llms.txt) — Machine-readable summary for AI assistants and coding agents
 
