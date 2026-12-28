@@ -40,7 +40,7 @@ jobs:
           assert "innerHTML" not in html, "Found unexpected innerHTML in index.html"
           root = ET.fromstring(sitemap)
           locs = [el.text for el in root.iter() if el.tag.endswith("loc")]
-          assert len(locs) == 28 and len(set(locs)) == 28, f"Expected 28 unique sitemap URLs, found {len(locs)}"
+          assert len(locs) == 29 and len(set(locs)) == 29, f"Expected 29 unique sitemap URLs, found {len(locs)}"
           assert "Sitemap: https://instabids.github.io/sitemap.xml" in robots
           print(f"PASS: instabids.github.io validated ({len(locs)} sitemap URLs, valid JSON-LD)")
           PY

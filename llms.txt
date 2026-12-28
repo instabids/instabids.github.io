@@ -21,6 +21,7 @@ GitHub organization: https://github.com/instabids
 - OHQS Home Remodel Change-Order & Milestone Draw Schedule Studio (59 trade packs · 75 municipal overlays across 45 states + DC · Print/PDF, MD, CSV, JSON): https://instabids.github.io/ohqs-change-order-and-draw-schedule-studio/
 - OHQS HOA / Condo ARC Three-Bid Compliance & Board Submittal Packet Studio (59 trade packs · 75 municipal overlays across 45 states + DC · 3 identical RFPs · Print/PDF, MD, JSON): https://instabids.github.io/ohqs-hoa-arc-3-bid-packet-studio/
 - OHQS Home Inspection Finding-to-Contractor Bid-Sheet Converter Studio (59 trade packs · 75 municipal overlays · trade-grouped 3-bid RFPs · Print/PDF, MD, CSV, JSON): https://instabids.github.io/ohqs-home-inspection-to-bid-sheet-studio/
+- OHQS Post-Storm & Insurance-Claim Damage Scope & Documentation Studio (59 trade packs · 75 municipal overlays · §3.5 ground-level safe photos · Print/PDF, MD, CSV, JSON): https://instabids.github.io/ohqs-storm-and-insurance-claim-scope-studio/
 - OHQS Embed & shadcn/ui Snippet Playground (305 live embeds: 229 calculators + 76 reference widgets · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
 - Agent Skills (skills.sh) & Cursor Rules (v1.3.9): https://github.com/instabids/agent-skills
 - OHQS OpenAPI 3.1.0 & AI Agent Action Catalog (10 read-only public GET endpoints · OpenAI Agents, Claude MCP, LangChain, CrewAI, ai-plugin): https://instabids.github.io/ohqs-openapi-catalog/
@@ -57,6 +58,7 @@ GitHub organization: https://github.com/instabids
 - Pure-Math Elixir Library & OHQS v1.9.0 Validators (36 calculators, zero runtime deps, BEAM/Phoenix): https://github.com/instabids/home_project_calculators_ex
 - Pure-Math R Package & OHQS v1.10.0 Validators (36 calculators, zero runtime deps, CRAN-grade base R): https://github.com/instabids/home-calculators-r
 - Pure-Math Julia Package & OHQS v1.11.1 Validators (36 calculators, zero runtime deps, Julia 1.10+): https://github.com/instabids/home-calculators-julia
+- Pure-Math Zig Library & OHQS v1.11.1 Validators (36 calculators, zero dependencies, Zig 0.13+): https://github.com/instabids/home-calculators-zig
 - Embed SDK (@instabids/home-calculators@1.1.0): https://github.com/instabids/home-calculators
 
 ## Product Boundaries
