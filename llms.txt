@@ -6,16 +6,16 @@ Canonical product llms.txt: https://instabids.ai/llms.txt
 GitHub organization: https://github.com/instabids
 
 ## Open Standards & Datasets
-- Open Home Quote Standard (OHQS v1.6.0 — 47 packs, 45/45 5-module packs, 53 flagship city overlays across 32 states): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
-- Open Home Datasets (v1.6.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
-- U.S. Municipal Home Permit Rules Atlas (53 overlays · 32 states · CSV/JSON/MD export): https://instabids.github.io/us-home-permit-rules-atlas/
+- Open Home Quote Standard (OHQS v1.7.0 — 47 packs, 45/45 5-module packs, 57 flagship city overlays across 35 states + DC): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
+- Open Home Datasets (v1.7.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
+- U.S. Municipal Home Permit Rules Atlas (57 overlays · 35 states + DC · CSV/JSON/MD export): https://instabids.github.io/us-home-permit-rules-atlas/
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
 - OHQS Offline-First Blind-Bid & RFP Comparison Studio (47 forms · 45/45 5-module packs · Bidder A/B/C): https://instabids.github.io/ohqs-blind-bid-studio/
-- OHQS Bilingual EN/ES Scope & Permit Readiness Wizard (47 forms · 53 .gov overlays · 32 states): https://instabids.github.io/ohqs-bilingual-scope-wizard/
-- OHQS Schema Validator & Linter Studio (145 bundled v1.6.0 records · RFC 0001 probe · CI YAML): https://instabids.github.io/ohqs-validator-studio/
+- OHQS Bilingual EN/ES Scope & Permit Readiness Wizard (47 forms · 57 .gov overlays · 35 states + DC): https://instabids.github.io/ohqs-bilingual-scope-wizard/
+- OHQS Schema Validator & Linter Studio (149 bundled v1.7.0 records · RFC 0001 probe · CI YAML): https://instabids.github.io/ohqs-validator-studio/
 - OHQS Embed & shadcn/ui Snippet Playground (221+ calculators · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
-- Agent Skills (skills.sh) & Cursor Rules (v1.3.3): https://github.com/instabids/agent-skills
+- Agent Skills (skills.sh) & Cursor Rules (v1.3.4): https://github.com/instabids/agent-skills
 - Universal AI Coding-Agent Rules & Prompt Pack (Cursor, Claude Code, Windsurf, Copilot, Cline, Codex, v0/Bolt/Lovable): https://instabids.github.io/ohqs-ai-coding-rules/
 
 ## Canonical Public Tools & Open-Data Endpoints on instabids.ai
