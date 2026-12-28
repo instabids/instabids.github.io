@@ -12,6 +12,7 @@ GitHub organization: https://github.com/instabids
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
 - OHQS Offline-First Blind-Bid & RFP Comparison Studio (47 forms · 45/45 5-module packs · Bidder A/B/C): https://instabids.github.io/ohqs-blind-bid-studio/
+- OHQS Bilingual EN/ES Scope & Permit Readiness Wizard (47 forms · 53 .gov overlays · 32 states): https://instabids.github.io/ohqs-bilingual-scope-wizard/
 - OHQS Embed & shadcn/ui Snippet Playground (221+ calculators · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
 - Agent Skills (skills.sh) & Cursor Rules (v1.3.3): https://github.com/instabids/agent-skills
 - Universal AI Coding-Agent Rules & Prompt Pack (Cursor, Claude Code, Windsurf, Copilot, Cline, Codex, v0/Bolt/Lovable): https://instabids.github.io/ohqs-ai-coding-rules/
@@ -40,6 +41,7 @@ GitHub organization: https://github.com/instabids
 - Pure-Math PHP 8.2+ Library & OHQS v1.5.0 Validator (36 calculators, WordPress/Laravel): https://github.com/instabids/home-project-calculators-php
 - Pure-Math C# / .NET 8 Library & OHQS v1.5.0 Validator (36 calculators, ASP.NET/Blazor/Azure): https://github.com/instabids/home-project-calculators-dotnet
 - Pure-Math Java 21 / JVM Library & OHQS v1.5.0 Validator (36 calculators, Spring Boot/Android/JVM): https://github.com/instabids/home-project-calculators-jvm
+- Pure-Math Ruby 3.2+ Gem & OHQS v1.6.0 Validator (36 calculators, Rails/Sinatra/Shopify): https://github.com/instabids/home-project-calculators-rb
 - Embed SDK (@instabids/home-calculators@1.1.0): https://github.com/instabids/home-calculators
 
 ## Product Boundaries
