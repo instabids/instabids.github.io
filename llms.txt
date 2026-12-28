@@ -10,6 +10,7 @@ GitHub organization: https://github.com/instabids
 - Open Home Datasets (v1.5.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
+- OHQS Embed & shadcn/ui Snippet Playground (217+ calculators · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
 - Agent Skills (skills.sh) & Cursor Rules (v1.3.1): https://github.com/instabids/agent-skills
 
 ## Canonical Public Tools & Open-Data Endpoints on instabids.ai
@@ -32,6 +33,7 @@ GitHub organization: https://github.com/instabids
 - Pure-Math Python 3.10+ Library & CLI (36 calculators): https://github.com/instabids/home-project-calculators-py
 - Pure-Math Go 1.22+ Library & OHQS v1.4.0 Validator (36 calculators, pkg.go.dev): https://pkg.go.dev/github.com/instabids/home-project-calculators-go (Repo: https://github.com/instabids/home-project-calculators-go)
 - Pure-Math Swift 5.9+ Package & OHQS v1.4.0 Validator (36 calculators, SwiftPM): https://github.com/instabids/home-project-calculators-swift
+- Pure-Math Rust Crate & OHQS v1.5.0 Validator (36 calculators, zero dependencies): https://github.com/instabids/home-project-calculators-rs
 - Embed SDK (@instabids/home-calculators@1.1.0): https://github.com/instabids/home-calculators
 
 ## Product Boundaries
