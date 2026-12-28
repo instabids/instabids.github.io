@@ -295,7 +295,7 @@
       <section class="stats" aria-label="Ecosystem summary">
         <div class="stat"><strong>13</strong><span>Live Interactive Sandboxes</span></div>
         <div class="stat"><strong>47 / 34 / 40</strong><span>OHQS Forms / 5-Module / Overlays (19 States)</span></div>
-        <div class="stat"><strong>36</strong><span>Pure-Math Trade Calculators (TS &amp; Python)</span></div>
+        <div class="stat"><strong>36</strong><span>Pure-Math Trade Calculators (TS, Python &amp; Go)</span></div>
         <div class="stat"><strong>Big 4</strong><span>React, Vue, Svelte &amp; Web Components</span></div>
         <div class="stat"><strong>MIT &amp; CC BY 4.0</strong><span>Zero Telemetry · Zero Invented Prices</span></div>
       </section>
@@ -444,6 +444,16 @@
           description: "Zero-dependency Python 3.10+ pure-math library and CLI of 36 residential trade geometry, sizing, and material-quantity calculators.",
           repo: "https://github.com/instabids/home-project-calculators-py",
           demo: ""
+        },
+        {
+          name: "home-project-calculators-go",
+          category: "Pure-Math Calculators",
+          version: "v1.0.0 (pkg.go.dev)",
+          license: "MIT",
+          description: "Zero-dependency Go 1.22+ pure-math library of 36 residential sizing calculators, CLI, and OHQS v1.4.0 structs & offline validators indexed on pkg.go.dev.",
+          repo: "https://github.com/instabids/home-project-calculators-go",
+          demo: "",
+          docs: "https://pkg.go.dev/github.com/instabids/home-project-calculators-go"
         },
         {
           name: "home-calculators",
@@ -610,6 +620,13 @@
             demoA.rel = "noopener noreferrer";
             demoA.textContent = "Open Live Sandbox \u2192";
             links.appendChild(demoA);
+          }
+          if (item.docs) {
+            const docsA = document.createElement("a");
+            docsA.href = item.docs;
+            docsA.rel = "noopener noreferrer";
+            docsA.textContent = "pkg.go.dev Docs \u2192";
+            links.appendChild(docsA);
           }
           const repoA = document.createElement("a");
           repoA.href = item.repo;
