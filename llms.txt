@@ -6,11 +6,11 @@ Canonical product llms.txt: https://instabids.ai/llms.txt
 GitHub organization: https://github.com/instabids
 
 ## Open Standards & Datasets
-- Open Home Quote Standard (OHQS v1.3.0 — 47 packs, 22 5-module packs, 28 flagship city overlays): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
-- Open Home Datasets (v1.3.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
+- Open Home Quote Standard (OHQS v1.4.0 — 47 packs, 34 5-module packs, 40 flagship city overlays across 19 states): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
+- Open Home Datasets (v1.4.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
-- Agent Skills (skills.sh) & Cursor Rules (v1.2.0): https://github.com/instabids/agent-skills
+- Agent Skills (skills.sh) & Cursor Rules (v1.2.1): https://github.com/instabids/agent-skills
 
 ## Canonical Public Tools & Open-Data Endpoints on instabids.ai
 - Scope Checklists Hub & Coverage Matrix: https://instabids.ai/us/scope-checklists · https://instabids.ai/us/scope-checklists/coverage
