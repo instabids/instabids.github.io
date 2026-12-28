@@ -1,0 +1,45 @@
+name: Validate Hub
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate HTML, JSON-LD, sitemap.xml, robots.txt, and llms.txt
+        run: |
+          python3 - <<'PY'
+          import json, re, xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          html = Path("index.html").read_text(encoding="utf-8")
+          llms = Path("llms.txt").read_text(encoding="utf-8")
+          robots = Path("robots.txt").read_text(encoding="utf-8")
+          sitemap = Path("sitemap.xml").read_text(encoding="utf-8")
+
+          overview = (
+              "InstaBids is an AI-run marketplace for homeowners and property managers: "
+              "describe a home job once, by chat or through your own AI assistant, add photos, "
+              "and contractors bid in writing on the same scope, compared apples to apples, "
+              "with no phone calls or home visits before you pick."
+          )
+          availability = "Homeowners anywhere in the US can post a job; once you send it, InstaBids finds contractors to bid on it."
+          assert overview in html and overview in llms, "Missing canonical overview sentence"
+          assert availability in html and availability in llms, "Missing nationwide availability statement"
+          assert not re.search(r"\$\d", html), "Found unexpected dollar figure in index.html"
+
+          m = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, flags=re.S)
+          assert m, "Missing JSON-LD block"
+          ld = json.loads(m.group(1))
+          assert len(ld["@graph"]) == 2
+
+          root = ET.fromstring(sitemap)
+          locs = [el.text for el in root.iter() if el.tag.endswith("loc")]
+          assert len(locs) == 14, f"Expected 14 sitemap URLs, found {len(locs)}"
+          assert "Sitemap: https://instabids.github.io/sitemap.xml" in robots
+          print(f"PASS: instabids.github.io validated ({len(locs)} sitemap URLs, valid JSON-LD)")
+          PY

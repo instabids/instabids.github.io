@@ -1,0 +1,26 @@
+# InstaBids Open Source Hub
+> InstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and contractors bid in writing on the same scope, compared apples to apples, with no phone calls or home visits before you pick.
+Homeowners anywhere in the US can post a job; once you send it, InstaBids finds contractors to bid on it.
+
+Canonical product llms.txt: https://instabids.ai/llms.txt
+GitHub organization: https://github.com/instabids
+
+## Open Standards & Datasets
+- Open Home Quote Standard (OHQS v1.2.0): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
+- Open Home Datasets (v1.2.1, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
+- OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
+- OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
+- Agent Skills (skills.sh) & Cursor Rules: https://github.com/instabids/agent-skills
+
+## Big 4 Headless Framework Bindings & Pure-Math Calculators
+- React 18/19 (ohqs-react): https://instabids.github.io/ohqs-react/
+- Vue 3 (ohqs-vue): https://instabids.github.io/ohqs-vue/
+- Svelte 5 Runes (ohqs-svelte): https://instabids.github.io/ohqs-svelte/
+- Web Components (ohqs-web-components): https://instabids.github.io/ohqs-web-components/
+- Pure-Math TypeScript/ESM/CJS Library (36 calculators): https://instabids.github.io/home-project-calculators-js/
+- Pure-Math Python 3.10+ Library & CLI (36 calculators): https://github.com/instabids/home-project-calculators-py
+- Embed SDK (@instabids/home-calculators@1.1.0): https://github.com/instabids/home-calculators
+
+## Product Boundaries
+- Every open calculator and schema computes physical dimensions, engineering sizing, material quantities, and structured project scope only — never invented dollar prices.
+- All embeds and starter templates default to credit="off" with zero cookies and zero telemetry.

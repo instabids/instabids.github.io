@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InstaBids Open Source — Standards, Calculators, Open Datasets &amp; Framework Kits</title>
+    <meta
+      name="description"
+      content="Canonical GitHub Pages hub for InstaBids Labs, Inc. open-source standards (OHQS v1.2.0), pure-math trade calculators, CC BY 4.0 open datasets, AI agent skills, and interactive framework sandboxes."
+    />
+    <link rel="canonical" href="https://instabids.github.io/" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "InstaBids Labs, Inc.",
+            "url": "https://instabids.ai",
+            "description": "InstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and contractors bid in writing on the same scope, compared apples to apples, with no phone calls or home visits before you pick.",
+            "sameAs": [
+              "https://github.com/instabids",
+              "https://instabids.github.io/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "name": "InstaBids Open Source Hub",
+            "url": "https://instabids.github.io/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "InstaBids Labs, Inc.",
+              "url": "https://instabids.ai"
+            }
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --ink: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+        --accent: #0f766e;
+        --accent-soft: #f0fdfa;
+        --hero-bg: #0f172a;
+        --hero-ink: #f8fafc;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.55;
+      }
+      header.hero {
+        background: var(--hero-bg);
+        color: var(--hero-ink);
+        padding: 2.5rem 1.25rem 2.25rem;
+      }
+      .wrap {
+        max-width: 1120px;
+        margin: 0 auto;
+      }
+      .eyebrow {
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #5eead4;
+        font-weight: 700;
+        margin: 0 0 0.4rem;
+      }
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: 2rem;
+        letter-spacing: -0.02em;
+      }
+      .lead {
+        margin: 0 0 0.6rem;
+        color: #e2e8f0;
+        max-width: 78ch;
+        font-size: 1.02rem;
+      }
+      .avail {
+        margin: 0 0 1.25rem;
+        color: #cbd5e1;
+        max-width: 78ch;
+        font-size: 0.94rem;
+      }
+      .cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.65rem;
+      }
+      .cta {
+        display: inline-block;
+        padding: 0.52rem 0.95rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.88rem;
+        border: 1px solid #334155;
+        background: #1e293b;
+        color: #f8fafc;
+      }
+      .cta.primary {
+        background: #14b8a6;
+        border-color: #14b8a6;
+        color: #042f2e;
+      }
+      main {
+        padding: 1.75rem 1.25rem 3.5rem;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+        gap: 0.85rem;
+        margin-bottom: 1.75rem;
+      }
+      .stat {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 0.95rem 1.1rem;
+      }
+      .stat strong {
+        display: block;
+        font-size: 1.45rem;
+        color: var(--ink);
+      }
+      .stat span {
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      .section-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin: 1.75rem 0 0.85rem;
+      }
+      .section-head h2 {
+        margin: 0;
+        font-size: 1.35rem;
+      }
+      .controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        align-items: center;
+        margin-bottom: 1rem;
+      }
+      .search {
+        padding: 0.5rem 0.75rem;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        font-size: 0.9rem;
+        min-width: 240px;
+        background: #fff;
+        color: var(--ink);
+      }
+      .pill {
+        border: 1px solid #cbd5e1;
+        background: #fff;
+        color: var(--muted);
+        border-radius: 999px;
+        padding: 0.35rem 0.75rem;
+        font-size: 0.82rem;
+        cursor: pointer;
+        font-weight: 500;
+      }
+      .pill.active {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+        gap: 1rem;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1.1rem 1.15rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .card h3 {
+        margin: 0;
+        font-size: 1.03rem;
+      }
+      .card p {
+        margin: 0;
+        font-size: 0.88rem;
+        color: var(--muted);
+        flex: 1;
+      }
+      .meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+      }
+      .tag {
+        font-size: 0.73rem;
+        padding: 0.14rem 0.5rem;
+        border-radius: 6px;
+        background: #f1f5f9;
+        color: #334155;
+        font-weight: 600;
+      }
+      .tag.live {
+        background: #ccfbf1;
+        color: #115e59;
+      }
+      .card-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 0.25rem;
+      }
+      .card-links a {
+        font-size: 0.83rem;
+        font-weight: 600;
+        color: var(--accent);
+        text-decoration: none;
+      }
+      .card-links a:hover {
+        text-decoration: underline;
+      }
+      .endpoints {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1.25rem;
+        margin-top: 2rem;
+      }
+      .endpoints ul {
+        margin: 0.6rem 0 0;
+        padding-left: 1.2rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 0.45rem 1.25rem;
+      }
+      .endpoints a {
+        color: var(--accent);
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .endpoints a:hover {
+        text-decoration: underline;
+      }
+      footer {
+        margin-top: 2.25rem;
+        padding-top: 1.15rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      footer a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">InstaBids Labs, Inc. · Open Source &amp; Open Standards</p>
+        <h1>InstaBids Open Source Hub</h1>
+        <p class="lead">
+          InstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and contractors bid in writing on the same scope, compared apples to apples, with no phone calls or home visits before you pick.
+        </p>
+        <p class="avail">
+          Homeowners anywhere in the US can post a job; once you send it, InstaBids finds contractors to bid on it.
+        </p>
+        <div class="cta-row">
+          <a class="cta primary" href="https://instabids.ai" rel="noopener noreferrer">Visit instabids.ai</a>
+          <a class="cta" href="https://github.com/instabids" rel="noopener noreferrer">GitHub Organization</a>
+          <a class="cta" href="https://instabids.github.io/open-home-quote-standard/" rel="noopener noreferrer">OHQS v1.2.0 Explorer</a>
+          <a class="cta" href="https://github.com/instabids/open-home-datasets" rel="noopener noreferrer">Open Datasets v1.2.1</a>
+          <a class="cta" href="https://instabids.ai/llms.txt" rel="noopener noreferrer">llms.txt</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="stats" aria-label="Ecosystem summary">
+        <div class="stat"><strong>13</strong><span>Live Interactive Sandboxes</span></div>
+        <div class="stat"><strong>47 / 16 / 22</strong><span>OHQS Forms / 5-Module / City Overlays</span></div>
+        <div class="stat"><strong>36</strong><span>Pure-Math Trade Calculators (TS &amp; Python)</span></div>
+        <div class="stat"><strong>Big 4</strong><span>React, Vue, Svelte &amp; Web Components</span></div>
+        <div class="stat"><strong>MIT &amp; CC BY 4.0</strong><span>Zero Telemetry · Zero Invented Prices</span></div>
+      </section>
+
+      <div class="section-head">
+        <h2>Open-Source Repositories &amp; Live Sandboxes</h2>
+        <span id="count-label" style="font-size:0.88rem;color:var(--muted);"></span>
+      </div>
+
+      <div class="controls">
+        <input id="search" class="search" type="search" placeholder="Filter repositories, stacks, or standards..." aria-label="Filter repositories" />
+        <div id="pills" style="display:flex;flex-wrap:wrap;gap:0.4rem;"></div>
+      </div>
+
+      <div id="grid" class="grid"></div>
+
+      <section class="endpoints">
+        <h2 style="margin:0 0 0.25rem;font-size:1.2rem;">Canonical Machine-Readable &amp; Public Endpoints on instabids.ai</h2>
+        <p style="margin:0;color:var(--muted);font-size:0.9rem;">
+          All public specifications, calculators, and datasets follow strict product boundaries: physical dimensions, engineering sizing, dated public-record references, and structured project scope only — never invented dollar prices.
+        </p>
+        <ul>
+          <li><a href="https://instabids.ai/llms.txt" rel="noopener noreferrer">instabids.ai/llms.txt</a> — AI &amp; agent overview</li>
+          <li><a href="https://instabids.ai/us/calculators" rel="noopener noreferrer">instabids.ai/us/calculators</a> — Web calculator directory (<a href="https://instabids.ai/us/calculators/index.json" rel="noopener noreferrer">index.json</a>)</li>
+          <li><a href="https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder" rel="noopener noreferrer">Contractor Bid-Sheet Builder</a> — Live OHQS v1 reference app</li>
+          <li><a href="https://instabids.ai/us/building-permits" rel="noopener noreferrer">instabids.ai/us/building-permits</a> — U.S. building permit reference hub</li>
+          <li><a href="https://instabids.ai/us/property-managers" rel="noopener noreferrer">instabids.ai/us/property-managers</a> — HOA &amp; property-manager hub</li>
+          <li><a href="https://instabids.ai/us/research/state-of-us-home-projects-2027" rel="noopener noreferrer">2027 U.S. Home Projects Study</a> — Open Census &amp; permit research</li>
+        </ul>
+      </section>
+
+      <footer>
+        Maintained openly by <strong>InstaBids Labs, Inc.</strong>
+        (<a href="https://instabids.ai" rel="noopener noreferrer">instabids.ai</a>) ·
+        <a href="https://github.com/instabids" rel="noopener noreferrer">github.com/instabids</a> ·
+        <a href="./llms.txt">Hub llms.txt</a> ·
+        <a href="./sitemap.xml">sitemap.xml</a>.
+        All open calculators and schemas compute physical quantities, engineering sizing, and structured project scope only — never invented dollar prices, zero telemetry, pre-pick anonymity preserved.
+      </footer>
+    </main>
+
+    <script>
+      const ITEMS = [
+        {
+          name: "open-home-quote-standard",
+          category: "Standards & Templates",
+          version: "v1.2.0",
+          license: "MIT & CC BY 4.0",
+          description: "Open Home Quote Standard (OHQS) v1 — Draft 2020-12 JSON Schemas, RFC 0001, 47 bilingual scope packs, 16 live 5-module trade packs, 22 flagship city overlays, and CITATION.cff (@ohqs/schema & ohqs-schema).",
+          repo: "https://github.com/instabids/open-home-quote-standard",
+          demo: "https://instabids.github.io/open-home-quote-standard/"
+        },
+        {
+          name: "ohqs-validate-action",
+          category: "Standards & Templates",
+          version: "v1.0.0 (@v1)",
+          license: "MIT & CC BY 4.0",
+          description: "Zero-dependency GitHub Action and offline CLI for validating OHQS v1 bilingual forms and bid-sheet JSON exports in CI.",
+          repo: "https://github.com/instabids/ohqs-validate-action",
+          demo: ""
+        },
+        {
+          name: "ohqs-print-templates",
+          category: "Standards & Templates",
+          version: "v1.0.0",
+          license: "MIT & CC BY 4.0",
+          description: "Zero-dependency printable HTML/Print-CSS and Markdown sheets for homeowner 3-bid comparison, contractor scope & change orders, inspector defect-to-scope briefs, and HOA RFPs.",
+          repo: "https://github.com/instabids/ohqs-print-templates",
+          demo: "https://instabids.github.io/ohqs-print-templates/"
+        },
+        {
+          name: "open-home-datasets",
+          category: "Open Data & AI Agents",
+          version: "v1.2.1",
+          license: "CC BY 4.0",
+          description: "Dated primary-source U.S. residential open datasets: 47 OHQS packs, 16 live 5-module packs, 372 .gov citations, 22 flagship city overlays, 46-jurisdiction Census permits, DuckDB/SQLite/Python query pack, CITATION.cff, and OpenAPI 3.0.3 spec.",
+          repo: "https://github.com/instabids/open-home-datasets",
+          demo: ""
+        },
+        {
+          name: "agent-skills",
+          category: "Open Data & AI Agents",
+          version: "v1.1.0",
+          license: "MIT",
+          description: "Pure-utility, zero-telemetry Agent Skills (skills.sh), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data.",
+          repo: "https://github.com/instabids/agent-skills",
+          demo: ""
+        },
+        {
+          name: "ohqs-react",
+          category: "Big 4 Framework Bindings",
+          version: "v1.0.0",
+          license: "MIT & CC BY 4.0",
+          description: "Zero-dependency headless React 18/19 hooks & components (useOhqsForm, useHomeCalculator, OhqsScopeBuilder, InstabidsCalculatorEmbed) wrapping 47 OHQS forms and 36 pure-math calculators.",
+          repo: "https://github.com/instabids/ohqs-react",
+          demo: "https://instabids.github.io/ohqs-react/"
+        },
+        {
+          name: "ohqs-vue",
+          category: "Big 4 Framework Bindings",
+          version: "v1.0.0",
+          license: "MIT & CC BY 4.0",
+          description: "Zero-dependency headless Vue 3 composables & components (useOhqsForm, useHomeCalculator, OhqsScopeBuilder, InstabidsCalculatorEmbed) wrapping 47 OHQS forms and 36 pure-math calculators.",
+          repo: "https://github.com/instabids/ohqs-vue",
+          demo: "https://instabids.github.io/ohqs-vue/"
+        },
+        {
+          name: "ohqs-svelte",
+          category: "Big 4 Framework Bindings",
+          version: "v1.0.0",
+          license: "MIT & CC BY 4.0",
+          description: "Zero-dependency headless Svelte 5 runes helpers & components (createOhqsForm, createHomeCalculator, OhqsScopeBuilder, InstabidsCalculatorEmbed) wrapping 47 OHQS forms and 36 pure-math calculators.",
+          repo: "https://github.com/instabids/ohqs-svelte",
+          demo: "https://instabids.github.io/ohqs-svelte/"
+        },
+        {
+          name: "ohqs-web-components",
+          category: "Big 4 Framework Bindings",
+          version: "v1.0.0",
+          license: "MIT & CC BY 4.0",
+          description: "Zero-dependency Custom Elements v1 (<instabids-calc-embed> & <ohqs-bid-sheet-embed>) for Squarespace, Wix, Webflow, Shopify, and plain HTML.",
+          repo: "https://github.com/instabids/ohqs-web-components",
+          demo: "https://instabids.github.io/ohqs-web-components/"
+        },
+        {
+          name: "home-project-calculators-js",
+          category: "Pure-Math Calculators",
+          version: "v1.0.0",
+          license: "MIT",
+          description: "Zero-dependency TypeScript/JavaScript (ESM + CJS + .d.ts) pure-math library of 36 residential trade geometry, sizing, and material-quantity calculators.",
+          repo: "https://github.com/instabids/home-project-calculators-js",
+          demo: "https://instabids.github.io/home-project-calculators-js/"
+        },
+        {
+          name: "home-project-calculators-py",
+          category: "Pure-Math Calculators",
+          version: "v1.0.0",
+          license: "MIT",
+          description: "Zero-dependency Python 3.10+ pure-math library and CLI of 36 residential trade geometry, sizing, and material-quantity calculators.",
+          repo: "https://github.com/instabids/home-project-calculators-py",
+          demo: ""
+        },
+        {
+          name: "home-calculators",
+          category: "Pure-Math Calculators",
+          version: "npm @1.1.0",
+          license: "MIT",
+          description: "Open-source SDK (@instabids/home-calculators) and zero-cookie embeddable widgets for U.S. home-project sizing calculators and OHQS bid-sheet embeds.",
+          repo: "https://github.com/instabids/home-calculators",
+          demo: ""
+        },
+        {
+          name: "wordpress-home-calculators",
+          category: "Pure-Math Calculators",
+          version: "v1.0.0",
+          license: "GPL-2.0-or-later",
+          description: "WordPress Gutenberg block and shortcode plugin for keyless, cookie-free sandboxed home-project calculators.",
+          repo: "https://github.com/instabids/wordpress-home-calculators",
+          demo: ""
+        },
+        {
+          name: "contractor-starter-nextjs",
+          category: "Framework Starters & Civic Kits",
+          version: "v1.0.0",
+          license: "MIT",
+          description: "Next.js + Tailwind CSS residential contractor starter with keyless sizing calculators (credit=off default) and 47 bilingual OHQS v1 scope forms.",
+          repo: "https://github.com/instabids/contractor-starter-nextjs",
+          demo: ""
+        },
+        {
+          name: "contractor-starter-vite",
+          category: "Framework Starters & Civic Kits",
+          version: "v1.0.0",
+          license: "MIT",
+          description: "Vite + React + TypeScript contractor starter ready for instant browser remix in Bolt.new, Lovable, and StackBlitz.",
+          repo: "https://github.com/instabids/contractor-starter-vite",
+          demo: "https://instabids.github.io/contractor-starter-vite/"
+        },
+        {
+          name: "contractor-starter-astro",
+          category: "Framework Starters & Civic Kits",
+          version: "v1.0.0",
+          license: "MIT",
+          description: "Static-first Astro 5 contractor starter theme with zero-cookie calculator embeds and 47 bilingual OHQS v1 scope forms.",
+          repo: "https://github.com/instabids/contractor-starter-astro",
+          demo: "https://instabids.github.io/contractor-starter-astro/"
+        },
+        {
+          name: "contractor-starter-sveltekit",
+          category: "Framework Starters & Civic Kits",
+          version: "v1.0.0",
+          license: "MIT",
+          description: "Static-export SvelteKit 2 + Svelte 5 contractor starter with keyless sizing calculators and 47 bilingual OHQS v1 scope forms.",
+          repo: "https://github.com/instabids/contractor-starter-sveltekit",
+          demo: "https://instabids.github.io/contractor-starter-sveltekit/"
+        },
+        {
+          name: "contractor-starter-nuxt",
+          category: "Framework Starters & Civic Kits",
+          version: "v1.0.0",
+          license: "MIT",
+          description: "Static-generated Nuxt 3 + Vue 3 contractor starter with keyless sizing calculators and 47 bilingual OHQS v1 scope forms.",
+          repo: "https://github.com/instabids/contractor-starter-nuxt",
+          demo: "https://instabids.github.io/contractor-starter-nuxt/"
+        },
+        {
+          name: "hoa-3bid-portal-starter",
+          category: "Framework Starters & Civic Kits",
+          version: "v1.0.0",
+          license: "MIT",
+          description: "Next.js + Tailwind CSS starter for HOA boards and property managers issuing standardized 3-bid RFPs using OHQS v1 scope sheets and blind comparisons.",
+          repo: "https://github.com/instabids/hoa-3bid-portal-starter",
+          demo: "https://instabids.github.io/hoa-3bid-portal-starter/"
+        },
+        {
+          name: "realtor-inspector-starter-nextjs",
+          category: "Framework Starters & Civic Kits",
+          version: "v1.0.0",
+          license: "MIT",
+          description: "Next.js inspection-to-scope portal for real estate teams and home inspectors with OHQS v1 forms and .gov permit-lookup links.",
+          repo: "https://github.com/instabids/realtor-inspector-starter-nextjs",
+          demo: ""
+        },
+        {
+          name: "disaster-recovery-homeowner-kit",
+          category: "Framework Starters & Civic Kits",
+          version: "v1.0.0",
+          license: "MIT",
+          description: "Zero-paywall civic post-storm bid-sheet and municipal .gov permit-lookup static Astro kit built on OHQS v1.",
+          repo: "https://github.com/instabids/disaster-recovery-homeowner-kit",
+          demo: "https://instabids.github.io/disaster-recovery-homeowner-kit/"
+        }
+      ];
+
+      const categories = ["All", "Live Sandboxes (13)", ...Array.from(new Set(ITEMS.map((i) => i.category)))];
+      let activeCategory = "All";
+      let query = "";
+
+      const pillsEl = document.getElementById("pills");
+      const gridEl = document.getElementById("grid");
+      const searchEl = document.getElementById("search");
+      const countEl = document.getElementById("count-label");
+
+      function renderPills() {
+        pillsEl.innerHTML = "";
+        for (const cat of categories) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "pill" + (cat === activeCategory ? " active" : "");
+          btn.textContent = cat;
+          btn.onclick = () => {
+            activeCategory = cat;
+            renderPills();
+            renderGrid();
+          };
+          pillsEl.appendChild(btn);
+        }
+      }
+
+      function renderGrid() {
+        const q = query.trim().toLowerCase();
+        const filtered = ITEMS.filter((item) => {
+          if (activeCategory === "Live Sandboxes (13)" && !item.demo) return false;
+          if (activeCategory !== "All" && activeCategory !== "Live Sandboxes (13)" && item.category !== activeCategory) return false;
+          if (!q) return true;
+          return (
+            item.name.toLowerCase().includes(q) ||
+            item.description.toLowerCase().includes(q) ||
+            item.category.toLowerCase().includes(q)
+          );
+        });
+        countEl.textContent = `Showing ${filtered.length} of ${ITEMS.length} repositories`;
+        gridEl.innerHTML = "";
+        for (const item of filtered) {
+          const card = document.createElement("article");
+          card.className = "card";
+
+          const h3 = document.createElement("h3");
+          h3.textContent = item.name;
+          card.appendChild(h3);
+
+          const meta = document.createElement("div");
+          meta.className = "meta-row";
+          for (const [text, cls] of [
+            [item.version, "tag"],
+            [item.license, "tag"],
+            ...(item.demo ? [["Live Sandbox", "tag live"]] : []),
+          ]) {
+            const span = document.createElement("span");
+            span.className = cls;
+            span.textContent = text;
+            meta.appendChild(span);
+          }
+          card.appendChild(meta);
+
+          const p = document.createElement("p");
+          p.textContent = item.description;
+          card.appendChild(p);
+
+          const links = document.createElement("div");
+          links.className = "card-links";
+          if (item.demo) {
+            const demoA = document.createElement("a");
+            demoA.href = item.demo;
+            demoA.rel = "noopener noreferrer";
+            demoA.textContent = "Open Live Sandbox \u2192";
+            links.appendChild(demoA);
+          }
+          const repoA = document.createElement("a");
+          repoA.href = item.repo;
+          repoA.rel = "noopener noreferrer";
+          repoA.textContent = "GitHub Repo";
+          links.appendChild(repoA);
+          card.appendChild(links);
+
+          gridEl.appendChild(card);
+        }
+      }
+
+      searchEl.oninput = () => {
+        query = searchEl.value;
+        renderGrid();
+      };
+
+      renderPills();
+      renderGrid();
+    </script>
+  </body>
+</html>

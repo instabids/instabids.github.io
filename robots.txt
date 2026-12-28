@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://instabids.github.io/sitemap.xml
