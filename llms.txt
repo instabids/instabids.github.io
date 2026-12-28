@@ -6,11 +6,21 @@ Canonical product llms.txt: https://instabids.ai/llms.txt
 GitHub organization: https://github.com/instabids
 
 ## Open Standards & Datasets
-- Open Home Quote Standard (OHQS v1.2.0): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
-- Open Home Datasets (v1.2.1, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
+- Open Home Quote Standard (OHQS v1.3.0 — 47 packs, 22 5-module packs, 28 flagship city overlays): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
+- Open Home Datasets (v1.3.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
-- Agent Skills (skills.sh) & Cursor Rules: https://github.com/instabids/agent-skills
+- Agent Skills (skills.sh) & Cursor Rules (v1.2.0): https://github.com/instabids/agent-skills
+
+## Canonical Public Tools & Open-Data Endpoints on instabids.ai
+- Scope Checklists Hub & Coverage Matrix: https://instabids.ai/us/scope-checklists · https://instabids.ai/us/scope-checklists/coverage
+- Contractor Bid-Sheet Builder: https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder
+- Contractor Written Scope & Change-Order Builder: https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder
+- HOA Three-Bid RFP & Scope Comparison Kit: https://instabids.ai/us/tools/hoa-three-bid-rfp-and-scope-comparison-kit
+- Disaster Recovery Bid & Permit Checklist: https://instabids.ai/us/disaster-recovery-contractor-bid-and-permit-checklist
+- 2027 U.S. Home Permit Complexity & Code-Cliff Index: https://instabids.ai/us/research/2027-us-home-permit-complexity-and-code-cliff-index
+- 213 Live Calculators (11 Category Sub-Hubs): https://instabids.ai/us/calculators · https://instabids.ai/us/calculators/index.json
+- Live Atom Feed (500 entries + WebSub): https://instabids.ai/us/feed.xml
 
 ## Big 4 Headless Framework Bindings & Pure-Math Calculators
 - React 18/19 (ohqs-react): https://instabids.github.io/ohqs-react/
