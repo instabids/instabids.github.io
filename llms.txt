@@ -31,6 +31,7 @@ GitHub organization: https://github.com/instabids
 - Pure-Math TypeScript/ESM/CJS Library (36 calculators): https://instabids.github.io/home-project-calculators-js/
 - Pure-Math Python 3.10+ Library & CLI (36 calculators): https://github.com/instabids/home-project-calculators-py
 - Pure-Math Go 1.22+ Library & OHQS v1.4.0 Validator (36 calculators, pkg.go.dev): https://pkg.go.dev/github.com/instabids/home-project-calculators-go (Repo: https://github.com/instabids/home-project-calculators-go)
+- Pure-Math Swift 5.9+ Package & OHQS v1.4.0 Validator (36 calculators, SwiftPM): https://github.com/instabids/home-project-calculators-swift
 - Embed SDK (@instabids/home-calculators@1.1.0): https://github.com/instabids/home-calculators
 
 ## Product Boundaries
