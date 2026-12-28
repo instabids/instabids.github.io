@@ -6,17 +6,17 @@ Canonical product llms.txt: https://instabids.ai/llms.txt
 GitHub organization: https://github.com/instabids
 
 ## Open Standards & Datasets
-- Open Home Quote Standard (OHQS v1.12.0 — 59 adaptive packs with complexity_tier & permit_relevance, 57 live 5-module packs, 76 flagship city overlays across 45 states + DC / 62 cities): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
-- Open Home Datasets (v1.12.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
-- U.S. Municipal Home Permit Rules Atlas (76 overlays · 45 states + DC · 62 cities · CSV/JSON/MD export): https://instabids.github.io/us-home-permit-rules-atlas/
+- Open Home Quote Standard (OHQS v1.13.0 — 75 adaptive packs with complexity_tier & permit_relevance, 73 live 5-module packs, 77 flagship city overlays across 45 states + DC / 63 cities): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
+- Open Home Datasets (v1.13.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
+- U.S. Municipal Home Permit Rules Atlas (77 overlays · 45 states + DC · 63 cities · CSV/JSON/MD export): https://instabids.github.io/us-home-permit-rules-atlas/
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
-- OHQS Offline-First Blind-Bid & RFP Comparison Studio (59 adaptive forms · 57 5-module packs · Bidder A/B/C · 1-tap Send to Any Contractor PDF/MD): https://instabids.github.io/ohqs-blind-bid-studio/
-- OHQS Bilingual EN/ES Scope & Permit Readiness Wizard (59 adaptive forms · 76 municipal overlays · 45 states + DC · 62 cities · 1-tap Send to Any Contractor PDF/MD): https://instabids.github.io/ohqs-bilingual-scope-wizard/
-- OHQS Schema Validator & Linter Studio (191 bundled v1.11.2 records · RFC 0001 probe · CI YAML): https://instabids.github.io/ohqs-validator-studio/
-- OHQS 3-Bid Line-Item Scope Diff & Permit Completeness Studio (59 trade packs · 57 5-module packs · 75 municipal overlays · Bid A/B/C): https://instabids.github.io/ohqs-scope-diff-studio/
-- OHQS City Permit Submittal Packet & Inspection Sequence Checklist (75 municipal overlays · 45 states + DC · 61 cities · 59 trade packs · EN/ES): https://instabids.github.io/ohqs-permit-packet-checklist/
-- OHQS Home Electrification, HVAC & Water Heater Upgrade Planner (BTU/tonnage, FHR, 240V amps · OHQS v1.11.2 · 59 packs · 75 municipal overlays): https://instabids.github.io/ohqs-home-energy-upgrade-planner/
+- OHQS Offline-First Blind-Bid & RFP Comparison Studio (75 adaptive forms · 73 5-module packs · Bidder A/B/C · 1-tap Send to Any Contractor PDF/MD): https://instabids.github.io/ohqs-blind-bid-studio/
+- OHQS Bilingual EN/ES Scope & Permit Readiness Wizard (75 adaptive forms · 77 municipal overlays · 45 states + DC · 63 cities · 1-tap Send to Any Contractor PDF/MD): https://instabids.github.io/ohqs-bilingual-scope-wizard/
+- OHQS Schema Validator & Linter Studio (225 bundled v1.13.0 records · RFC 0001 probe · CI YAML): https://instabids.github.io/ohqs-validator-studio/
+- OHQS 3-Bid Line-Item Scope Diff & Permit Completeness Studio (75 trade packs · 73 5-module packs · 77 municipal overlays · Bid A/B/C): https://instabids.github.io/ohqs-scope-diff-studio/
+- OHQS City Permit Submittal Packet & Inspection Sequence Checklist (77 municipal overlays · 45 states + DC · 63 cities · 75 trade packs · EN/ES): https://instabids.github.io/ohqs-permit-packet-checklist/
+- OHQS Home Electrification, HVAC & Water Heater Upgrade Planner (BTU/tonnage, FHR, 240V amps · OHQS v1.13.0 · 75 packs · 77 municipal overlays): https://instabids.github.io/ohqs-home-energy-upgrade-planner/
 - OHQS Home Remodel Punch-List, Final Inspection & Project Closeout Kit (59 trade packs · 75 municipal overlays across 45 states + DC · Print/PDF, MD, JSON): https://instabids.github.io/ohqs-contractor-closeout-kit/
 - OHQS Home Remodel Change-Order & Milestone Draw Schedule Studio (59 trade packs · 75 municipal overlays across 45 states + DC · Print/PDF, MD, CSV, JSON): https://instabids.github.io/ohqs-change-order-and-draw-schedule-studio/
 - OHQS HOA / Condo ARC Three-Bid Compliance & Board Submittal Packet Studio (59 trade packs · 75 municipal overlays across 45 states + DC · 3 identical RFPs · Print/PDF, MD, JSON): https://instabids.github.io/ohqs-hoa-arc-3-bid-packet-studio/
@@ -25,7 +25,7 @@ GitHub organization: https://github.com/instabids
 - OHQS Pre-Listing Home Sale Repair & Inspection-Prep Scope Studio (59 trade packs · 75 municipal overlays · §3.5 safe documentation · anonymous 3-bid RFPs · Print/PDF, MD, CSV, JSON): https://instabids.github.io/ohqs-pre-listing-home-sale-repair-scope-studio/
 - OHQS New Homeowner 90-Day Priority Maintenance & Bid-Scope Planner Studio (Days 1-30/31-60/61-90 · 59 trade packs · 75 municipal overlays · §3.5 safe · anonymous 3-bid RFPs · Print/PDF, MD, CSV, JSON): https://instabids.github.io/ohqs-new-homeowner-90-day-scope-planner/
 - OHQS Embed & shadcn/ui Snippet Playground (305 live embeds: 229 calculators + 76 reference widgets · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
-- Agent Skills (skills.sh) & Cursor Rules (v1.3.11): https://github.com/instabids/agent-skills
+- Agent Skills (skills.sh) & Cursor Rules (v1.3.12): https://github.com/instabids/agent-skills
 - OHQS OpenAPI 3.1.0 & AI Agent Action Catalog (10 read-only public GET endpoints · OpenAI Agents, Claude MCP, LangChain, CrewAI, ai-plugin): https://instabids.github.io/ohqs-openapi-catalog/
 - Universal AI Coding-Agent Rules & Prompt Pack (Cursor, Claude Code, Windsurf, Copilot, Cline, Codex, v0/Bolt/Lovable): https://instabids.github.io/ohqs-ai-coding-rules/
 
