@@ -6,19 +6,19 @@ Canonical product llms.txt: https://instabids.ai/llms.txt
 GitHub organization: https://github.com/instabids
 
 ## Open Standards & Datasets
-- Open Home Quote Standard (OHQS v1.8.0 — 50 packs, 48 live 5-module packs, 57 flagship city overlays across 35 states + DC): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
-- Open Home Datasets (v1.8.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
-- U.S. Municipal Home Permit Rules Atlas (57 overlays · 35 states + DC · CSV/JSON/MD export): https://instabids.github.io/us-home-permit-rules-atlas/
+- Open Home Quote Standard (OHQS v1.9.0 — 55 packs, 53 live 5-module packs, 67 flagship city overlays across 45 states + DC / 53 cities): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
+- Open Home Datasets (v1.9.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
+- U.S. Municipal Home Permit Rules Atlas (67 overlays · 45 states + DC · 53 cities · CSV/JSON/MD export): https://instabids.github.io/us-home-permit-rules-atlas/
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
 - OHQS Offline-First Blind-Bid & RFP Comparison Studio (47 forms · 45 5-module packs · Bidder A/B/C): https://instabids.github.io/ohqs-blind-bid-studio/
-- OHQS Bilingual EN/ES Scope & Permit Readiness Wizard (50 forms · 57 .gov overlays · 35 states + DC): https://instabids.github.io/ohqs-bilingual-scope-wizard/
-- OHQS Schema Validator & Linter Studio (155 bundled v1.8.0 records · RFC 0001 probe · CI YAML): https://instabids.github.io/ohqs-validator-studio/
-- OHQS 3-Bid Line-Item Scope Diff & Permit Completeness Studio (50 trade packs · 48 5-module packs · 57 .gov overlays · Bid A/B/C): https://instabids.github.io/ohqs-scope-diff-studio/
-- OHQS City Permit Submittal Packet & Inspection Sequence Checklist (57 .gov overlays · 35 states + DC · 50 trade packs · EN/ES): https://instabids.github.io/ohqs-permit-packet-checklist/
-- OHQS Home Electrification, HVAC & Water Heater Upgrade Planner (BTU/tonnage, FHR, 240V amps · OHQS v1.8.0 · 50 packs · 57 .gov overlays): https://instabids.github.io/ohqs-home-energy-upgrade-planner/
-- OHQS Embed & shadcn/ui Snippet Playground (301 live embeds: 225 calculators + 76 reference widgets · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
-- Agent Skills (skills.sh) & Cursor Rules (v1.3.5): https://github.com/instabids/agent-skills
+- OHQS Bilingual EN/ES Scope & Permit Readiness Wizard (55 forms · 67 municipal overlays · 45 states + DC): https://instabids.github.io/ohqs-bilingual-scope-wizard/
+- OHQS Schema Validator & Linter Studio (175 bundled v1.9.0 records · RFC 0001 probe · CI YAML): https://instabids.github.io/ohqs-validator-studio/
+- OHQS 3-Bid Line-Item Scope Diff & Permit Completeness Studio (55 trade packs · 53 5-module packs · 67 municipal overlays · Bid A/B/C): https://instabids.github.io/ohqs-scope-diff-studio/
+- OHQS City Permit Submittal Packet & Inspection Sequence Checklist (67 municipal overlays · 45 states + DC · 53 cities · 55 trade packs · EN/ES): https://instabids.github.io/ohqs-permit-packet-checklist/
+- OHQS Home Electrification, HVAC & Water Heater Upgrade Planner (BTU/tonnage, FHR, 240V amps · OHQS v1.9.0 · 55 packs · 67 municipal overlays): https://instabids.github.io/ohqs-home-energy-upgrade-planner/
+- OHQS Embed & shadcn/ui Snippet Playground (305 live embeds: 229 calculators + 76 reference widgets · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
+- Agent Skills (skills.sh) & Cursor Rules (v1.3.6): https://github.com/instabids/agent-skills
 - OHQS OpenAPI 3.1.0 & AI Agent Action Catalog (10 read-only public GET endpoints · OpenAI Agents, Claude MCP, LangChain, CrewAI, ai-plugin): https://instabids.github.io/ohqs-openapi-catalog/
 - Universal AI Coding-Agent Rules & Prompt Pack (Cursor, Claude Code, Windsurf, Copilot, Cline, Codex, v0/Bolt/Lovable): https://instabids.github.io/ohqs-ai-coding-rules/
 
@@ -29,7 +29,7 @@ GitHub organization: https://github.com/instabids
 - HOA Three-Bid RFP & Scope Comparison Kit: https://instabids.ai/us/tools/hoa-three-bid-rfp-and-scope-comparison-kit
 - Disaster Recovery Bid & Permit Checklist: https://instabids.ai/us/disaster-recovery-contractor-bid-and-permit-checklist
 - 2027 U.S. Home Permit Complexity & Code-Cliff Index: https://instabids.ai/us/research/2027-us-home-permit-complexity-and-code-cliff-index
-- 225 Live Calculators (11 Category Sub-Hubs) + 76 Reference Widgets = 301 Live Embeds: https://instabids.ai/us/calculators · https://instabids.ai/us/calculators/index.json
+- 229 Live Calculators (11 Category Sub-Hubs) + 76 Reference Widgets = 305 Live Embeds: https://instabids.ai/us/calculators · https://instabids.ai/us/calculators/index.json
 - Live shadcn/ui Registry (11 installable items): https://instabids.ai/us/r/registry.json
 - Live Atom Feed (500 entries + WebSub): https://instabids.ai/us/feed.xml
 

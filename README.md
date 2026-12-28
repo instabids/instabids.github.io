@@ -1,6 +1,6 @@
 # InstaBids Open Source Hub (`instabids.github.io`)
 
-Canonical GitHub Pages landing hub ([instabids.github.io](https://instabids.github.io/)) uniting all live GitHub Pages sandboxes, open standards (**OHQS v1.8.0**), **CC BY 4.0** residential open datasets (`v1.8.0`), pure-math trade calculators, Big 4 headless framework bindings, AI agent skills, and MIT starter templates maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
+Canonical GitHub Pages landing hub ([instabids.github.io](https://instabids.github.io/)) uniting all live GitHub Pages sandboxes, open standards (**OHQS v1.9.0**), **CC BY 4.0** residential open datasets (`v1.9.0`), pure-math trade calculators, Big 4 headless framework bindings, AI agent skills, and MIT starter templates maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
 
 ## Included Static Assets
 
