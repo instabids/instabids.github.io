@@ -2,6 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://instabids.github.io/</loc></url>
   <url><loc>https://instabids.github.io/open-home-quote-standard/</loc></url>
+  <url><loc>https://instabids.github.io/ohqs-blind-bid-studio/</loc></url>
+  <url><loc>https://instabids.github.io/ohqs-embed-playground/</loc></url>
+  <url><loc>https://instabids.github.io/us-home-permit-rules-atlas/</loc></url>
+  <url><loc>https://instabids.github.io/ohqs-ai-coding-rules/</loc></url>
   <url><loc>https://instabids.github.io/home-project-calculators-js/</loc></url>
   <url><loc>https://instabids.github.io/ohqs-react/</loc></url>
   <url><loc>https://instabids.github.io/ohqs-vue/</loc></url>
