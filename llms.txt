@@ -6,7 +6,7 @@ Canonical product llms.txt: https://instabids.ai/llms.txt
 GitHub organization: https://github.com/instabids
 
 ## Open Standards & Datasets
-- Open Home Quote Standard (OHQS v1.21.0 — 175 adaptive packs with complexity_tier & permit_relevance, 173 live 5-module packs, 77 flagship city overlays across 45 states + DC / 63 cities): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
+- Open Home Quote Standard (OHQS v1.21.1 — 175 adaptive packs with complexity_tier & permit_relevance, 173 live 5-module packs, 77 flagship city overlays across 45 states + DC / 63 cities, plus MIT zero-dep CRM import/export adapters for Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr & QuickBooks): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/ · 5-Min CRM Guide: https://github.com/instabids/open-home-quote-standard/blob/main/docs/ADOPT-OHQS-IN-5-MINUTES.md)
 - Open Home Datasets (v1.21.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
 - U.S. Municipal Home Permit Rules Atlas (77 overlays · 45 states + DC · 63 cities · CSV/JSON/MD export): https://instabids.github.io/us-home-permit-rules-atlas/
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
