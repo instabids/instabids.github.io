@@ -42,7 +42,9 @@ GitHub organization: https://github.com/instabids
 - 2027 U.S. Home Permit Complexity & Code-Cliff Index: https://instabids.ai/us/research/2027-us-home-permit-complexity-and-code-cliff-index
 - 229 Live Calculators (11 Category Sub-Hubs) + 76 Reference Widgets = 305 Live Embeds: https://instabids.ai/us/calculators · https://instabids.ai/us/calculators/index.json
 - Live shadcn/ui Registry (11 installable items): https://instabids.ai/us/r/registry.json
-- Live Atom Feed (500 entries + WebSub): https://instabids.ai/us/feed.xml
+- Open Data Index (20 JSON + 20 CSV + 19 MCP + 7 embed endpoints) & Live Atom Feed (500 entries + WebSub): https://instabids.ai/us/data-index.json · https://instabids.ai/us/feed.xml
+- oEmbed 1.0 Provider Endpoint (calculators & scope checklists, JSON): https://instabids.ai/us/oembed
+- Developer Docs & Hosted MCP Server (public zero-auth + OAuth 2.1): https://instabids.ai/developers · https://instabids.ai/api/agent/public-mcp
 
 ## Big 4 Headless Framework Bindings & Pure-Math Calculators
 - React 18/19 (ohqs-react): https://instabids.github.io/ohqs-react/
