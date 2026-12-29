@@ -6,8 +6,8 @@ Canonical product llms.txt: https://instabids.ai/llms.txt
 GitHub organization: https://github.com/instabids
 
 ## Open Standards & Datasets
-- Open Home Quote Standard (OHQS v1.18.0 — 100 adaptive packs with complexity_tier & permit_relevance, 98 live 5-module packs, 77 flagship city overlays across 45 states + DC / 63 cities): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
-- Open Home Datasets (v1.18.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
+- Open Home Quote Standard (OHQS v1.19.0 — 128 adaptive packs with complexity_tier & permit_relevance, 126 live 5-module packs, 77 flagship city overlays across 45 states + DC / 63 cities): https://github.com/instabids/open-home-quote-standard (Interactive Explorer: https://instabids.github.io/open-home-quote-standard/)
+- Open Home Datasets (v1.19.0, CC BY 4.0, CITATION.cff, DuckDB/SQLite/Python query pack): https://github.com/instabids/open-home-datasets
 - U.S. Municipal Home Permit Rules Atlas (77 overlays · 45 states + DC · 63 cities · CSV/JSON/MD export): https://instabids.github.io/us-home-permit-rules-atlas/
 - OHQS GitHub Action & Offline CLI Validator: https://github.com/instabids/ohqs-validate-action
 - OHQS Printable Bid-Sheet & HOA Scope Templates: https://instabids.github.io/ohqs-print-templates/
@@ -29,7 +29,7 @@ GitHub organization: https://github.com/instabids
 - OHQS Hardscape, Irrigation & Stucco Adaptive Scope Studio (OHQS v1.17.0 · 95/95 published adaptive packs incl. Wave 23 · 93 5-module · 77 overlays / 63 cities · pure-math hardscape/sprinkler/stucco sizing · 1-tap Send to Any Contractor PDF/MD/CSV/JSON): https://instabids.github.io/ohqs-hardscape-irrigation-and-stucco-scope-studio/
 - OHQS Home Systems Upgrade Scope Studio (Mini-Split HVAC, Tankless Water Heater, Sump Pump & Whole-House Rewire · OHQS v1.17.0 · 95/95 published adaptive packs incl. Wave 24 · 93 5-module · 77 overlays / 63 cities · strict §3.5 closed-panel/dry-footing safety · 1-tap Send to Any Contractor PDF/MD/CSV/JSON): https://instabids.github.io/ohqs-home-systems-upgrade-scope-studio/
 - OHQS Embed & shadcn/ui Snippet Playground (305 live embeds: 229 calculators + 76 reference widgets · 11 registry items · 6 targets): https://instabids.github.io/ohqs-embed-playground/
-- Agent Skills (skills.sh) & Cursor Rules (v1.3.17): https://github.com/instabids/agent-skills
+- Agent Skills (skills.sh) & Cursor Rules (v1.3.18): https://github.com/instabids/agent-skills
 - OHQS OpenAPI 3.1.0 & AI Agent Action Catalog (10 read-only public GET endpoints · OpenAI Agents, Claude MCP, LangChain, CrewAI, ai-plugin): https://instabids.github.io/ohqs-openapi-catalog/
 - Universal AI Coding-Agent Rules & Prompt Pack (Cursor, Claude Code, Windsurf, Copilot, Cline, Codex, v0/Bolt/Lovable): https://instabids.github.io/ohqs-ai-coding-rules/
 
